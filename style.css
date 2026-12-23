@@ -21,20 +21,23 @@ body{
   padding: 16px;
 }
 
-.img{
+.card .img{
   width:80%;
   height: 50%;
 }
 
-.head{
+.content .head{
   font-family: outfit;
   font-weight: 700;
   font-size: 24px;
   color: black;
+  text-align: center;
+  
 }
 
-.des{
+.content .des{
   font-family: outfit;
   font-size: 16px;
   color:  hsl(218, 44%, 22%);
+  text-align: center;
 }
